@@ -1,0 +1,6 @@
+@WebApplication_Prelim_BSIT32E2_HostAddress = http://localhost:5117
+
+GET {{WebApplication_Prelim_BSIT32E2_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
